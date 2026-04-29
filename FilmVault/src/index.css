@@ -1,0 +1,367 @@
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  background-color: #0d1117; 
+  border-bottom: 1px solid #1f2937;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.hero {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+
+    filter: blur(5px);
+  transform: scale(1.05);
+
+ 
+  mask-image: linear-gradient(to top, black 25%, transparent 40%);
+  -webkit-mask-image: linear-gradient(to top, black 25%, transparent 40%);
+
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.4),
+    transparent
+  );
+
+  z-index: 1;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  max-width: 500px;
+  z-index: 2;
+}
+
+.hero-overlay h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  opacity: 0.85;
+  margin-bottom: 10px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: black;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.top3-container{
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.btn {
+  padding: 7px 16px;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0) !important;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #f57b2a;
+  transform: translateY(-1px);
+}
+
+.btn::after {
+  display: none;
+}
+.logo {
+  color: #f57b2a;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.movie-card {
+  background: #ffffff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+  width: 100%;
+  
+}
+
+.movie-card:hover {
+  border-color: #bdbdbd;
+  transform: translateY(-2px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+
+.movie-card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 12px 14px 4px;
+}
+
+
+.movie-card p {
+  font-size: 13px;
+  color: #666;
+  margin: 0 14px 10px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  padding: 1rem;
+}
+.movie-card {
+  width: 220px;
+  background: #111827;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.movie-card p {
+  margin: 5px 0;
+  color: #cbd5e1;
+}
+@media (max-width: 1200px) {
+  .movies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .movies-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.movie-card {
+ 
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 1.2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.logo {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding: 0 1rem;
+}
+
+.logo h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #FFD700, #FF8C00, #FFD700);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeInDown 0.8s ease;
+}
+
+.logo p {
+  color: #c9d1d9;
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+  padding: 0 1rem;
+}
+
+.logo p::before,
+.logo p::after {
+  content: "★";
+  color: #FFD700;
+  font-size: 0.8rem;
+  margin: 0 10px;
+  opacity: 0.7;
+}
+
+.logo p::before {
+  content: "★";
+}
+
+.logo p::after {
+  content: "★";
+}
+
+
+/* Wrapper dyal kolchi */
+.filter-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 2rem 1rem;
+}
+
+/* L'header li fih l'katba */
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Titre "Catalogue complet" */
+.filter-catalogue-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(135deg, #ffffff, #e50914);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Sous-titre "Parcourez votre collection personnelle" */
+.filter-catalogue-subtitle {
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+}
+
+/* Compteur "3 FILMS TROUVÉS" */
+.filter-found-count {
+  background: rgba(229, 9, 20, 0.15);
+  padding: 0.5rem 1.2rem;
+  border-radius: 30px;
+  color: #e50914;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  font-family: monospace;
+}
+
+.filters {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.filters select {
+  padding: 0.7rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: #0a0a1a;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  outline: none;
+}
+
+.filters select:hover {
+  border-color: #e50914;
+  background: #16213e;
+}
+
+.filters select:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.2);
+}
+
