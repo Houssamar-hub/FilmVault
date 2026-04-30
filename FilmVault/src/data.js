@@ -78,7 +78,7 @@ export const movies = [
     ],
     description:
       "When the Joker emerges, he wreaks havoc on Gotham. Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
-    image: "https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg",
+    image: "https://www.audioholics.com/editorials/the-dark-knight/image",
     trailer: "https://www.youtube.com/watch?v=EXeTwQWrcwY",
     rating: 5,
     
@@ -117,7 +117,7 @@ export const movies = [
     description:
       "A sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits, and where humans are changed into beasts. A Studio Ghibli masterpiece.",
     image:
-      "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Film_Poster.jpg",
+      "https://i0.wp.com/gkids.com/wp-content/uploads/2026/04/GF26_Posters_7_SPRTD_A.jpg?fit=692%2C1024&ssl=1",
     trailer: "https://www.youtube.com/watch?v=ByXuk9QqQkk",
     rating: 4,
   },
@@ -182,7 +182,7 @@ export const movies = [
     description:
       "A detective investigates the death of a patriarch of an eccentric, combative family. A delightful whodunit that plays with genre conventions in inventive ways.",
     image:
-      "https://upload.wikimedia.org/wikipedia/en/e/e8/Knives_Out_poster.jpeg",
+      "https://m.media-amazon.com/images/M/MV5BZDU5ZTRkYmItZjg0Mi00ZTQwLThjMWItNWM3MTMxMzVjZmVjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     trailer: "https://www.youtube.com/watch?v=qGqiHJTsRkQ",
     rating: 4,
   },

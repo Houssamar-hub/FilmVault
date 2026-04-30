@@ -1,3 +1,4 @@
+@import "tailwindcss";
 body {
   background-color: black;
   color: white;
@@ -283,26 +284,22 @@ body {
 .logo p::after {
   content: "★";
 }
-
-
-/* Wrapper dyal kolchi */
 .filter-wrapper {
-  max-width: 1400px;
+  max-width: 700px;
   margin: 0 auto;
+  margin-left: 41%;
+  margin-top: 50px;
+  margin-bottom: 50px;
   padding: 2rem 2rem 1rem;
 }
 
-/* L'header li fih l'katba */
 .filter-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: flex-start;
   margin-bottom: 2rem;
-  flex-wrap: wrap;
-  gap: 1rem;
 }
 
-/* Titre "Catalogue complet" */
 .filter-catalogue-title {
   font-size: 2rem;
   font-weight: 700;
@@ -313,14 +310,12 @@ body {
   color: transparent;
 }
 
-/* Sous-titre "Parcourez votre collection personnelle" */
 .filter-catalogue-subtitle {
   color: rgba(255, 255, 255, 0.5);
   margin: 0.5rem 0 0;
   font-size: 0.9rem;
 }
 
-/* Compteur "3 FILMS TROUVÉS" */
 .filter-found-count {
   background: rgba(229, 9, 20, 0.15);
   padding: 0.5rem 1.2rem;
@@ -338,7 +333,6 @@ body {
   justify-content: flex-start;
   gap: 1rem;
   flex-wrap: wrap;
-  margin-top: 0.5rem;
 }
 
 .filters select {
@@ -364,4 +358,83 @@ body {
   border-color: #e50914;
   box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.2);
 }
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+  background: #111;
+  color: white;
+  padding: 15px;
+
+  border-radius: 15px;
+
+  width: 80%;    
+  max-width: 380px; 
+
+  text-align: center;
+  position: relative;
+
+  transform: scale(0.7);
+  animation: popUp 0.3s ease forwards;
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: black;
+  color: white;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+}
+
+.modal-close:hover {
+  background: red;
+}
+
+@keyframes popUp {
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.input-pro {
+  @apply w-full px-3 py-2 bg-transparent border border-gray-700 rounded-md text-white 
+  focus:outline-none focus:border-white transition;
+}
+
+.label {
+  @apply block text-sm text-gray-400 mb-1;
+}
